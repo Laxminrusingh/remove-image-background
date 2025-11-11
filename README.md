@@ -1,7 +1,7 @@
 # AI Background Remover
 
 ## 🚀 Live Website
-🔗 [AI Jugaad - Background Remover](https://aijugaad.netlify.app/)
+🔗 https://remove-image-background-y767.onrender.com
 
 ## 📌 About the Project
 AI Background Remover is a simple and effective web-based tool that allows users to remove the background from images instantly using an AI-powered API. It provides a seamless and user-friendly experience for background removal with just a few clicks.
