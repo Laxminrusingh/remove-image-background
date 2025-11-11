@@ -23,15 +23,15 @@ AI Background Remover is a simple and effective web-based tool that allows users
 (Include screenshots of your website here to showcase its UI)
 
 ## 🚀 How to Use
-1. Open the [AI Jugaad Background Remover](https://aijugaad.netlify.app/).
+1. Open the https://remove-image-background-y767.onrender.com
 2. Click on the **Upload Image** button and select an image.
 3. Click on **Remove Background** to process the image.
 4. Download the background-free image with a single click.
 
 ## 🖥️ Deployment
-This project is deployed on **Netlify**. You can easily deploy your own version by:
+This project is deployed on **Render**. You can easily deploy your own version by:
 1. Uploading your code to **GitHub**.
-2. Connecting the repository to **Netlify**.
+2. Connecting the repository to **Render**.
 3. Deploying with a single click.
 
 ## 📌 API Used
